@@ -8,10 +8,6 @@
 ![SHAP](https://img.shields.io/badge/SHAP-XAI-purple?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-**Joy Muthoni Wanjiru | SCT213-C002-0004/2022**  
-**BSc Data Science — Jomo Kenyatta University of Agriculture and Technology (JKUAT)**  
-**Supervisor: Mr. Isaac Mwangi Kega**
-
 </div>
 
 ---
